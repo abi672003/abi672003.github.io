@@ -95,15 +95,6 @@
     }).join("");
   })();
 
-  // bars
-  (function () {
-    const el = $("#skillBars"); if (!el) return;
-    el.innerHTML = C.bars.map(function (b) {
-      return '<div class="bar-row"><div class="bar-top"><b>' + esc(b.label) + '</b><span>' + b.value + '%</span></div>'
-        + '<div class="bar-track"><i class="bar-fill" data-v="' + b.value + '"></i></div></div>';
-    }).join("");
-  })();
-
   // projects
   (function () {
     const el = $("#projectGrid"); if (!el) return;
@@ -156,8 +147,7 @@
     if (list) list.innerHTML =
         '<li><a href="mailto:' + esc(C.email) + '" data-cursor="link">' + ICON.mail + esc(C.email) + '</a>'
       + '<button type="button" class="copy-mail" id="copyMail">copy</button></li>'
-      + '<li><a href="tel:' + esc(String(C.phone).replace(/\s/g, "")) + '" data-cursor="link">' + ICON.phone + esc(C.phone) + '</a></li>'
-      + '<li><span>' + ICON.pin + esc(C.location) + '</span></li>';
+      + '<li><a href="tel:' + esc(String(C.phone).replace(/\s/g, "")) + '" data-cursor="link">' + ICON.phone + esc(C.phone) + '</a></li>';
 
     if (soc) {
       const s = [
@@ -183,11 +173,9 @@
       en.target.classList.add("in");
       io.unobserve(en.target);
       if (en.target.id === "about") runCounters();
-      $$(".bar-fill", en.target).forEach(function (f) { f.style.width = f.dataset.v + "%"; });
     });
   }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
   $$(".reveal").forEach(function (e) { io.observe(e); });
-  const barsWrap = $(".bars-wrap"); if (barsWrap) io.observe(barsWrap);
 
   /* counters */
   let counted = false;

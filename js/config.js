@@ -27,7 +27,6 @@ const CONFIG = {
   ----------------------------------------------------------------- */
   email: "abitha672003@gmail.com",
   phone: "+91 63856 64691",
-  location: "Chennai, Tamil Nadu, India",
   resume: "assets/Abitha-M-Resume.pdf",
 
   links: {
@@ -58,18 +57,7 @@ const CONFIG = {
   ],
 
   /* ---------------------------------------------------------------
-     5. PROFICIENCY BARS
-  ----------------------------------------------------------------- */
-  bars: [
-    { label: "Python & Data Wrangling", value: 90 },
-    { label: "Machine Learning / Deep Learning", value: 82 },
-    { label: "SQL & Databases", value: 85 },
-    { label: "NLP & Transformers", value: 78 },
-    { label: "Power BI & Visualisation", value: 75 }
-  ],
-
-  /* ---------------------------------------------------------------
-     6. PROJECTS   <-- the part you'll swap out later
+     5. PROJECTS   <-- the part you'll swap out later
      ---------------------------------------------------------------
      To add a project: copy one { ... } block, paste it, edit the text.
      To remove one: delete its { ... } block (and the comma).
@@ -148,7 +136,7 @@ const CONFIG = {
   ],
 
   /* ---------------------------------------------------------------
-     7. TIMELINE  (type: "work" or "study")
+     6. TIMELINE  (type: "work" or "study")
   ----------------------------------------------------------------- */
   timeline: [
     {
@@ -156,12 +144,6 @@ const CONFIG = {
       role: "MTech — Artificial Intelligence & Data Science",
       meta: "CGPA 8.6 · Full-time · Tamil Nadu",
       body: "Specialising in applied machine learning, deep learning and large-language-model systems."
-    },
-    {
-      type: "work", date: "Jun — Jul 2023", org: "EZOFIS",
-      role: "Intern — Digital Marketing using AI",
-      meta: "Thirunelveli, Tamil Nadu · Online",
-      body: "Recognised for high-performing posts and video content, then built an NLP-powered AI SQL project that redirected my career toward machine learning."
     },
     {
       type: "study", date: "2021 — 2025", org: "Ramco Institute of Technology",
@@ -181,7 +163,7 @@ const CONFIG = {
   ],
 
   /* ---------------------------------------------------------------
-     8. AWARDS + CERTIFICATES
+     7. AWARDS + CERTIFICATES
   ----------------------------------------------------------------- */
   awards: [
     { year: "2023", rank: "1st / 7 teams", title: "AI Project Challenge",

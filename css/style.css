@@ -302,16 +302,6 @@ body.cursor-hover .cursor-ring{width:58px;height:58px;margin:-29px 0 0 -29px;
   box-shadow:0 12px 24px -12px rgba(16,38,110,.75)}
 .skill-face b{font-size:.86rem;font-weight:700;color:var(--navy);font-family:var(--f-body)}
 
-.bars-wrap{margin-top:clamp(2rem,4vw,3rem);background:var(--card);border:1px solid var(--line);
-  border-radius:var(--r-l);padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow-m)}
-.bars{display:grid;gap:1rem}
-.bar-row{display:grid;gap:.4rem}
-.bar-top{display:flex;justify-content:space-between;font-size:.84rem;font-weight:600;color:var(--ink-2)}
-.bar-top b{color:var(--navy)}
-.bar-track{height:8px;border-radius:8px;background:var(--mist);overflow:hidden}
-.bar-fill{display:block;height:100%;width:0;border-radius:8px;background:var(--grad);
-  transition:width 1.4s var(--ease)}
-
 /* PROJECTS */
 .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
   gap:clamp(1rem,2.2vw,1.6rem)}

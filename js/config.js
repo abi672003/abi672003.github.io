@@ -140,6 +140,12 @@ const CONFIG = {
   ----------------------------------------------------------------- */
   timeline: [
     {
+      type: "work", date: "From Dec 2026", org: "LTIMindtree",
+      role: "Incoming Intern — Energy & Utilities",
+      meta: "Whitefield, Bangalore, Karnataka · starting 14 Dec (tentative)",
+      body: "Joining LTIMindtree's energy and utilities practice to apply data science and AI to industry problems. Exact role to be confirmed."
+    },
+    {
       type: "study", date: "Jul 2025 — Present", org: "VIT, Chennai",
       role: "MTech — Artificial Intelligence & Data Science",
       meta: "CGPA 8.6 · Full-time · Tamil Nadu",

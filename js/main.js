@@ -69,7 +69,7 @@
       { icon: ICON.linkedin, label: "LinkedIn",         href: C.links.linkedin }
     ];
     el.innerHTML = items.map(function (i) {
-      return '<a class="hs-item" href="' + esc(i.href) + '" target="_blank" rel="noopener" data-cursor="link">'
+      return '<a class="hs-item" href="' + esc(i.href) + '" target="_blank" rel="noopener">'
            + i.icon + '<span>' + esc(i.label) + '</span></a>';
     }).join("");
   })();
@@ -145,9 +145,9 @@
   (function () {
     const list = $("#contactList"), soc = $("#socials");
     if (list) list.innerHTML =
-        '<li><a href="mailto:' + esc(C.email) + '" data-cursor="link">' + ICON.mail + esc(C.email) + '</a>'
+        '<li><a href="mailto:' + esc(C.email) + '">' + ICON.mail + esc(C.email) + '</a>'
       + '<button type="button" class="copy-mail" id="copyMail">copy</button></li>'
-      + '<li><a href="tel:' + esc(String(C.phone).replace(/\s/g, "")) + '" data-cursor="link">' + ICON.phone + esc(C.phone) + '</a></li>';
+      + '<li><a href="tel:' + esc(String(C.phone).replace(/\s/g, "")) + '">' + ICON.phone + esc(C.phone) + '</a></li>';
 
     if (soc) {
       const s = [
@@ -159,7 +159,7 @@
       ];
       soc.innerHTML = s.map(function (x) {
         return '<a class="soc" href="' + esc(x.h) + '" target="_blank" rel="noopener" title="' + esc(x.n)
-             + '" aria-label="' + esc(x.n) + '" data-cursor="link">' + x.i + '</a>';
+             + '" aria-label="' + esc(x.n) + '">' + x.i + '</a>';
       }).join("");
     }
   })();
@@ -237,28 +237,7 @@
     window.dispatchEvent(new CustomEvent("themechange", { detail: next }));
   });
 
-  /* ---------------- 6. CURSOR ---------------- */
-  (function () {
-    if (REDUCE || !window.matchMedia("(pointer:fine)").matches) return;
-    const dot = $("#cursorDot"), ring = $("#cursorRing");
-    let x = 0, y = 0, rx = 0, ry = 0;
-    document.addEventListener("pointermove", function (e) {
-      x = e.clientX; y = e.clientY;
-      document.body.classList.add("cursor-on");
-      dot.style.transform = "translate(" + x + "px," + y + "px)";
-    }, { passive: true });
-    (function loop() {
-      rx += (x - rx) * 0.16; ry += (y - ry) * 0.16;
-      ring.style.transform = "translate(" + rx + "px," + ry + "px)";
-      requestAnimationFrame(loop);
-    })();
-    document.addEventListener("pointerover", function (e) {
-      const t = e.target.closest("a,button,[data-cursor],.proj,.skill");
-      document.body.classList.toggle("cursor-hover", !!t);
-    });
-  })();
-
-  /* ---------------- 7. 3D TILT ---------------- */
+  /* ---------------- 6. 3D TILT ---------------- */
   function tilt(el, max, scale) {
     if (REDUCE || !window.matchMedia("(pointer:fine)").matches) return;
     el.addEventListener("pointermove", function (e) {
@@ -284,7 +263,7 @@
     }, { passive: true });
   })();
 
-  /* ---------------- 8. PROJECT MODAL ---------------- */
+  /* ---------------- 7. PROJECT MODAL ---------------- */
   const modal = $("#modal"), mBody = $("#modalBody");
   let lastFocus = null;
 
@@ -328,7 +307,7 @@
     if (card && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openModal(+card.dataset.i); }
   });
 
-  /* ---------------- 9. COPY EMAIL ---------------- */
+  /* ---------------- 8. COPY EMAIL ---------------- */
   document.addEventListener("click", function (e) {
     const b = e.target.closest("#copyMail");
     if (!b) return;
@@ -339,7 +318,7 @@
     } else { b.textContent = C.email; }
   });
 
-  /* ---------------- 10. CONTACT FORM ---------------- */
+  /* ---------------- 9. CONTACT FORM ---------------- */
   (function () {
     const form = $("#contactForm"); if (!form) return;
     const status = $("#formStatus"), btn = $("#sendBtn"), label = $(".send-label", btn);

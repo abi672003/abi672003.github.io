@@ -99,16 +99,6 @@ main,.nav,.footer{position:relative;z-index:1}
 .scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:999;
   background:var(--grad);border-radius:0 3px 3px 0;transition:width .1s linear}
 
-.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;z-index:9998;pointer-events:none;
-  border-radius:50%;mix-blend-mode:normal;opacity:0;transition:opacity .3s}
-.cursor-dot{width:7px;height:7px;background:var(--blue-2);margin:-3.5px 0 0 -3.5px}
-.cursor-ring{width:36px;height:36px;border:1.6px solid var(--blue-2);margin:-18px 0 0 -18px;
-  transition:width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),
-             background .3s,opacity .3s}
-body.cursor-on .cursor-dot,body.cursor-on .cursor-ring{opacity:1}
-body.cursor-hover .cursor-ring{width:58px;height:58px;margin:-29px 0 0 -29px;
-  background:rgba(58,99,232,.12)}
-
 /* preloader */
 .preloader{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;
   background:var(--paper);transition:opacity .8s var(--ease),visibility .8s}
@@ -475,7 +465,6 @@ body.cursor-hover .cursor-ring{width:58px;height:58px;margin:-29px 0 0 -29px;
   .burger{display:flex}
   .nav-cta{display:none}
   .about-stats{grid-template-columns:repeat(2,1fr)}
-  .cursor-dot,.cursor-ring{display:none}
 }
 @media (max-width:520px){
   .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}

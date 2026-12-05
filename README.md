@@ -71,36 +71,22 @@ python3 -m http.server 5173
 
 ---
 
-## 4. Putting it online (free, permanent link)
+## 4. It is already online
 
-### GitHub Pages — recommended
+**Live site: <https://abi672003.github.io/>**
+Repo: <https://github.com/abi672003/abi672003.github.io>
+
+To publish any change you make:
 
 ```bash
 cd "Portfolio personal"
-git init
-git add .
-git commit -m "Portfolio site"
-git branch -M main
-git remote add origin https://github.com/abi672003/portfolio.git   # create this repo first
-git push -u origin main
+git add -A
+git commit -m "Update projects"
+git push
 ```
 
-Then on GitHub: **Settings → Pages → Source: Deploy from a branch →
-`main` / `/ (root)` → Save**.
-
-Your link, in about a minute:
-`https://abi672003.github.io/portfolio/`
-
-For a cleaner URL, name the repo `abi672003.github.io` instead — then the
-site lives at `https://abi672003.github.io/`.
-
-### Netlify — even faster
-
-Go to <https://app.netlify.com/drop> and drag this whole folder onto the page.
-You get a live link immediately, and can rename it to
-`abitha-m.netlify.app` in site settings.
-
----
+GitHub rebuilds the site in about a minute. Hard-refresh
+(Cmd+Shift+R) if you still see the old version.
 
 ## 5. Adding it to LinkedIn
 

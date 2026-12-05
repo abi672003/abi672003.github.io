@@ -359,8 +359,10 @@
 
       if (!KEY_READY) {
         btn.disabled = false; label.textContent = "Send message";
-        say('Direct sending isn\'t switched on yet — <a href="' + mailtoFallback(d)
-          + '">open this message in your email app</a>, or write to <strong>' + esc(C.email) + '</strong>.', "bad");
+        var link = mailtoFallback(d);
+        say('Opening your email app with this message ready to send. If nothing happens, '
+          + '<a href="' + link + '">use this link</a> or write to <strong>' + esc(C.email) + '</strong>.', "info");
+        try { window.location.href = link; } catch (e) {}
         return;
       }
 
